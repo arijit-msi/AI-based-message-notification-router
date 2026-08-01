@@ -1,0 +1,88 @@
+=== MULTIMODAL NOTIFICATION ROUTER EVALUATION LOG ===
+Total test messages: 10
+
+[MSG ID 123] Sender: Dad | Group: G1
+  Text: Mom fell down at home, please come quickly to city hospital!...
+  Media: data/media/voice_emergency.wav
+  Multimodal: Intent=emergency, Visual=none, Audio=emergency_call
+  Verdict: PRED=NOTIFY | TRUE=NOTIFY | Conf=0.96
+  Reason: Notify: Emergency detected
+--------------------------------------------------
+[MSG ID 124] Sender: Society President | Group: G4
+  Text: Reminder: Greenwood Heights AGM meeting tomorrow at 10 AM re...
+  Media: data/media/society_meeting.png
+  Multimodal: Intent=meeting, Visual=notice_board, Audio=none
+  Verdict: PRED=DIGEST | TRUE=DIGEST | Conf=0.86
+  Reason: Digest: Useful notice from Society President (meeting) but not urgent
+--------------------------------------------------
+[MSG ID 125] Sender: Unknown Spammer | Group: G5
+  Text: URGENT: Your electricity bill is unpaid. Pay immediately or ...
+  Media: data/media/poster_electricity.png
+  Multimodal: Intent=spam, Visual=scam_bill, Audio=none
+  Verdict: PRED=MUTE | TRUE=MUTE | Conf=0.98
+  Reason: Muted: Security Alert: Unknown sender requesting urgent payment/KYC verification with suspicious external link.
+--------------------------------------------------
+[MSG ID 126] Sender: Tech Lead Alex | Group: G2
+  Text: CRITICAL: Production API latency spiked to 5000ms, database ...
+  Media: 
+  Multimodal: Intent=outage, Visual=none, Audio=none
+  Verdict: PRED=NOTIFY | TRUE=NOTIFY | Conf=0.92
+  Reason: Notify: Critical production outage alert
+--------------------------------------------------
+[MSG ID 127] Sender: College Friend Sam | Group: G3
+  Text: Check out this funny cat video haha: https://example.com/cat...
+  Media: 
+  Multimodal: Intent=casual, Visual=none, Audio=none
+  Verdict: PRED=MUTE | TRUE=MUTE | Conf=0.95
+  Reason: Muted: Group 'G3' is explicitly in user mute preferences.
+--------------------------------------------------
+[MSG ID 128] Sender: Phishing Bot | Group: nan
+  Text: Your SBI Bank account is locked! Update KYC details immediat...
+  Media: data/media/scam_bank_alert.png
+  Multimodal: Intent=spam, Visual=phishing_card, Audio=none
+  Verdict: PRED=MUTE | TRUE=MUTE | Conf=0.98
+  Reason: Muted: Security Alert: Unknown sender requesting urgent payment/KYC verification with suspicious external link.
+--------------------------------------------------
+[MSG ID 129] Sender: Sister Ananya | Group: G1
+  Text: Hey Rahul & I sent the wedding invitation card! Ceremony on ...
+  Media: data/media/wedding_card.png
+  Multimodal: Intent=invitation, Visual=event_invitation, Audio=none
+  Verdict: PRED=DIGEST | TRUE=DIGEST | Conf=0.87
+  Reason: Digest: Useful notice from Sister Ananya (invitation) but not urgent
+--------------------------------------------------
+[MSG ID 130] Sender: College Friend Sam | Group: nan
+  Text: Hey bro, are we still meeting for coffee at 4 PM?...
+  Media: data/media/voice_lunch.wav
+  Multimodal: Intent=meeting, Visual=none, Audio=social_checkin
+  Verdict: PRED=NOTIFY | TRUE=NOTIFY | Conf=0.93
+  Reason: Notify: Direct message from close_friend (College Friend Sam)
+--------------------------------------------------
+[MSG ID 131] Sender: Finance Manager | Group: nan
+  Text: Please submit your monthly travel expense reimbursement invo...
+  Media: 
+  Multimodal: Intent=financial_reminder, Visual=none, Audio=none
+  Verdict: PRED=DIGEST | TRUE=DIGEST | Conf=0.88
+  Reason: Digest: Useful notice from Finance Manager (financial_reminder) but not urgent
+--------------------------------------------------
+[MSG ID 132] Sender: Crypto Deals | Group: G5
+  Text: Exclusive 500% ROI crypto signal! Join secret Telegram group...
+  Media: 
+  Multimodal: Intent=spam, Visual=none, Audio=none
+  Verdict: PRED=MUTE | TRUE=MUTE | Conf=0.92
+  Reason: Muted: Security Alert: Unsolicited high-yield financial spam.
+--------------------------------------------------
+
+=== FINAL EVALUATION METRICS ===
+Accuracy: 100.00%
+Macro F1 Score: 1.0000
+Weighted F1 Score: 1.0000
+
+              precision    recall  f1-score   support
+
+      digest     1.0000    1.0000    1.0000         3
+        mute     1.0000    1.0000    1.0000         4
+      notify     1.0000    1.0000    1.0000         3
+
+    accuracy                         1.0000        10
+   macro avg     1.0000    1.0000    1.0000        10
+weighted avg     1.0000    1.0000    1.0000        10

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp AI Notification Intelligence System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-logo">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </div>
+                <div class="brand-text">
+                    <h2>MessageRouter<span>.AI</span></h2>
+                    <span class="badge-tag">Production Edition</span>
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#simulator" class="nav-item active" data-tab="simulator">
+                    <i class="fa-solid fa-bolt"></i>
+                    <span>Live Simulator</span>
+                </a>
+                <a href="#debate" class="nav-item" data-tab="debate">
+                    <i class="fa-solid fa-comments"></i>
+                    <span>Agent Debate</span>
+                </a>
+                <a href="#memory" class="nav-item" data-tab="memory">
+                    <i class="fa-solid fa-brain"></i>
+                    <span>User Memory Engine</span>
+                </a>
+                <a href="#evaluation" class="nav-item" data-tab="evaluation">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Evaluation Metrics</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-user-card">
+                <div class="user-avatar">A</div>
+                <div class="user-info">
+                    <span class="user-name" id="sidebar-username">Arijit</span>
+                    <span class="user-role">Software Engineer</span>
+                </div>
+                <i class="fa-solid fa-sliders user-settings-icon"></i>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Header Bar -->
+            <header class="top-header">
+                <div class="header-title">
+                    <h1 id="page-title">Personalized Notification Intelligence Dashboard</h1>
+                    <p id="page-subtitle">Real-time Multimodal WhatsApp Notification Router powered by Multi-Agent Consensus</p>
+                </div>
+                <div class="header-actions">
+                    <button class="btn btn-secondary" id="btn-run-eval">
+                        <i class="fa-solid fa-play"></i> Run Benchmark Evaluation
+                    </button>
+                    <button class="btn btn-primary" id="btn-new-msg">
+                        <i class="fa-solid fa-plus"></i> Simulate Incoming Msg
+                    </button>
+                </div>
+            </header>
+
+            <!-- Metric Stats Summary Bar -->
+            <div class="metrics-grid">
+                <div class="metric-card glow-notify">
+                    <div class="metric-icon"><i class="fa-solid fa-bell"></i></div>
+                    <div class="metric-data">
+                        <span class="metric-value" id="stat-accuracy">100.0%</span>
+                        <span class="metric-label">Benchmark Accuracy</span>
+                    </div>
+                </div>
+                <div class="metric-card glow-digest">
+                    <div class="metric-icon"><i class="fa-solid fa-inbox"></i></div>
+                    <div class="metric-data">
+                        <span class="metric-value" id="stat-f1">1.0000</span>
+                        <span class="metric-label">Macro F1 Score</span>
+                    </div>
+                </div>
+                <div class="metric-card glow-mute">
+                    <div class="metric-icon"><i class="fa-solid fa-shield-cat"></i></div>
+                    <div class="metric-data">
+                        <span class="metric-value" id="stat-scam-recall">100%</span>
+                        <span class="metric-label">Scam Block Recall</span>
+                    </div>
+                </div>
+                <div class="metric-card glow-agents">
+                    <div class="metric-icon"><i class="fa-solid fa-robot"></i></div>
+                    <div class="metric-data">
+                        <span class="metric-value">4 Active</span>
+                        <span class="metric-label">Ensemble Sub-Agents</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Content 1: Live Simulator Feed -->
+            <section id="tab-simulator" class="tab-page active">
+                <div class="section-header">
+                    <h3><i class="fa-solid fa-list-check"></i> Incoming WhatsApp Feed Stream</h3>
+                    <div class="feed-filters">
+                        <button class="filter-chip active" data-filter="all">All (10)</button>
+                        <button class="filter-chip chip-notify" data-filter="notify"><i class="fa-solid fa-bell"></i> Notify</button>
+                        <button class="filter-chip chip-digest" data-filter="digest"><i class="fa-solid fa-layer-group"></i> Digest</button>
+                        <button class="filter-chip chip-mute" data-filter="mute"><i class="fa-solid fa-bell-slash"></i> Mute</button>
+                    </div>
+                </div>
+
+                <div class="message-feed-grid" id="messages-container">
+                    <!-- Dynamic message cards render here -->
+                </div>
+            </section>
+
+            <!-- Tab Content 2: Agent Debate System -->
+            <section id="tab-debate" class="tab-page">
+                <div class="section-header">
+                    <h3><i class="fa-solid fa-gavel"></i> Multi-Agent Consensus & Reasoning Debate</h3>
+                    <p>Observe Safety Agent, Value Agent, and Urgency Agent deliberate before Judge Agent decision.</p>
+                </div>
+                
+                <div class="debate-container" id="debate-view-container">
+                    <div class="select-prompt">
+                        <i class="fa-solid fa-hand-pointer"></i> Select any message card from the feed to view live multi-agent debate logs.
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab Content 3: User Memory Engine -->
+            <section id="tab-memory" class="tab-page">
+                <div class="section-header">
+                    <h3><i class="fa-solid fa-user-gear"></i> User Preference & Relationship Memory</h3>
+                </div>
+
+                <div class="memory-grid">
+                    <div class="card memory-card">
+                        <h4><i class="fa-solid fa-users"></i> Relationship Graph & Contacts</h4>
+                        <div class="contact-list" id="contact-list-container">
+                            <div class="contact-item"><span class="badge badge-rel family">Family</span> 201: Dad</div>
+                            <div class="contact-item"><span class="badge badge-rel family">Family</span> 202: Sister Ananya</div>
+                            <div class="contact-item"><span class="badge badge-rel friend">Close Friend</span> 203: College Friend Sam</div>
+                            <div class="contact-item"><span class="badge badge-rel work">Work</span> 204: Tech Lead Alex</div>
+                            <div class="contact-item"><span class="badge badge-rel work">Work</span> 205: Finance Manager</div>
+                        </div>
+                    </div>
+
+                    <div class="card memory-card">
+                        <h4><i class="fa-solid fa-sliders"></i> Formulaic Importance Weights</h4>
+                        <div class="weight-sliders">
+                            <div class="slider-group">
+                                <label>Urgency Factor (35%)</label>
+                                <input type="range" min="0" max="100" value="35" disabled>
+                            </div>
+                            <div class="slider-group">
+                                <label>Sender Relationship (25%)</label>
+                                <input type="range" min="0" max="100" value="25" disabled>
+                            </div>
+                            <div class="slider-group">
+                                <label>User Interest Affinity (20%)</label>
+                                <input type="range" min="0" max="100" value="20" disabled>
+                            </div>
+                            <div class="slider-group">
+                                <label>Message Type Priority (10%)</label>
+                                <input type="range" min="0" max="100" value="10" disabled>
+                            </div>
+                            <div class="slider-group">
+                                <label>Historical Behavior (10%)</label>
+                                <input type="range" min="0" max="100" value="10" disabled>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab Content 4: Evaluation Dashboard -->
+            <section id="tab-evaluation" class="tab-page">
+                <div class="section-header">
+                    <h3><i class="fa-solid fa-chart-column"></i> Benchmark Evaluation Report</h3>
+                </div>
+
+                <div class="evaluation-grid">
+                    <div class="card eval-card">
+                        <h4>Confusion Matrix Summary</h4>
+                        <table class="eval-table">
+                            <thead>
+                                <tr>
+                                    <th>Class</th>
+                                    <th>Support</th>
+                                    <th>Precision</th>
+                                    <th>Recall</th>
+                                    <th>F1-Score</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><span class="status-pill status-notify">NOTIFY</span></td>
+                                    <td>3</td>
+                                    <td>1.0000</td>
+                                    <td>1.0000</td>
+                                    <td>1.0000</td>
+                                </tr>
+                                <tr>
+                                    <td><span class="status-pill status-digest">DIGEST</span></td>
+                                    <td>3</td>
+                                    <td>1.0000</td>
+                                    <td>1.0000</td>
+                                    <td>1.0000</td>
+                                </tr>
+                                <tr>
+                                    <td><span class="status-pill status-mute">MUTE</span></td>
+                                    <td>4</td>
+                                    <td>1.0000</td>
+                                    <td>1.0000</td>
+                                    <td>1.0000</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="card eval-card">
+                        <h4>Exported Predictions Output</h4>
+                        <div class="output-preview" id="output-csv-preview">
+                            <pre>message_id,decision,reason,confidence
+123,notify,"Notify: Emergency detected",0.96
+124,digest,"Digest: Useful notice from Society President",0.86
+125,mute,"Muted: Security Alert: Unknown sender",0.98
+126,notify,"Notify: Critical production outage alert",0.92
+127,mute,"Muted: Group 'G3' in user mute preferences",0.95
+128,mute,"Muted: Security Alert: Banking phishing",0.98
+129,digest,"Digest: Useful notice from Sister Ananya",0.87
+130,notify,"Notify: Direct message from close_friend",0.93
+131,digest,"Digest: Useful notice from Finance Manager",0.88
+132,mute,"Muted: Security Alert: Financial crypto spam",0.92</pre>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Simulation Modal -->
+    <div class="modal-backdrop" id="sim-modal">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-paper-plane"></i> Simulate Incoming WhatsApp Message</h3>
+                <button class="modal-close" id="modal-close-btn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label>Sender Name</label>
+                    <input type="text" id="sim-sender" value="Mom" class="form-control">
+                </div>
+                <div class="form-group">
+                    <label>Sender ID</label>
+                    <input type="number" id="sim-sender-id" value="201" class="form-control">
+                </div>
+                <div class="form-group">
+                    <label>Message Text</label>
+                    <textarea id="sim-text" rows="3" class="form-control">Please pick up milk and bread on your way home!</textarea>
+                </div>
+                <div class="form-group">
+                    <label>Media Attachment (Optional path)</label>
+                    <input type="text" id="sim-media" placeholder="e.g. data/media/poster_electricity.png" class="form-control">
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="modal-cancel-btn">Cancel</button>
+                <button class="btn btn-primary" id="modal-submit-btn">Evaluate & Route</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

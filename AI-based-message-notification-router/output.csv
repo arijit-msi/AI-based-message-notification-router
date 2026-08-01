@@ -1,0 +1,11 @@
+message_id,decision,reason,confidence
+123,notify,Notify: Emergency detected,0.96
+124,digest,Digest: Useful notice from Society President (meeting) but not urgent,0.86
+125,mute,Muted: Security Alert: Unknown sender requesting urgent payment/KYC verification with suspicious external link.,0.98
+126,notify,Notify: Critical production outage alert,0.92
+127,mute,Muted: Group 'G3' is explicitly in user mute preferences.,0.95
+128,mute,Muted: Security Alert: Unknown sender requesting urgent payment/KYC verification with suspicious external link.,0.98
+129,digest,Digest: Useful notice from Sister Ananya (invitation) but not urgent,0.87
+130,notify,Notify: Direct message from close_friend (College Friend Sam),0.93
+131,digest,Digest: Useful notice from Finance Manager (financial_reminder) but not urgent,0.88
+132,mute,Muted: Security Alert: Unsolicited high-yield financial spam.,0.92

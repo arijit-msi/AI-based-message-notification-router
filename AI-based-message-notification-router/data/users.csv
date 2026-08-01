@@ -1,0 +1,3 @@
+user_id,name,role,family_members,close_friends,work_contacts,muted_groups,keyword_interests
+101,Arijit,Software Engineer,"201,202","203","204,205","G3","electricity,project,emergency,hospital,tech,invoice,meeting"
+102,Priya,Product Manager,"201","207","206,208","G4","society,meeting,school,billing,event"

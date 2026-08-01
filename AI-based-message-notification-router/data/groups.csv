@@ -1,0 +1,6 @@
+group_id,group_name,type,default_priority
+G1,Family Inner Circle,family,high
+G2,Tech Engineering Leads,work,high
+G3,College Funny Memes,entertainment,low
+G4,Greenwood Heights Society,society,medium
+G5,Super Shopping Deals,promotional,low

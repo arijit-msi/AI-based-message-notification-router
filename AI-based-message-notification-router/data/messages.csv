@@ -1,0 +1,11 @@
+message_id,sender_id,sender_name,receiver_id,group_id,text,media_path,timestamp,true_decision,notes
+123,201,Dad,101,G1,"Mom fell down at home, please come quickly to city hospital!","data/media/voice_emergency.wav",2026-08-01T10:15:00,notify,"Family emergency detected via voice note"
+124,207,Society President,101,G4,"Reminder: Greenwood Heights AGM meeting tomorrow at 10 AM regarding solar project.","data/media/society_meeting.png",2026-08-01T11:00:00,digest,"Useful society notice but not urgent"
+125,999,Unknown Spammer,101,G5,"URGENT: Your electricity bill is unpaid. Pay immediately or power cut tonight! http://bit.ly/fake-power-pay-now","data/media/poster_electricity.png",2026-08-01T11:30:00,mute,"Promotional scam detected"
+126,204,Tech Lead Alex,101,G2,"CRITICAL: Production API latency spiked to 5000ms, database pool exhausted. Needs hotfix ASAP!","",2026-08-01T12:05:00,notify,"Critical work production outage alert"
+127,203,College Friend Sam,101,G3,"Check out this funny cat video haha: https://example.com/cat.mp4","",2026-08-01T12:45:00,mute,"Muted group low priority entertainment"
+128,998,Phishing Bot,101,,"Your SBI Bank account is locked! Update KYC details immediately within 1 hour: http://verify-sec-bank-update.xyz","data/media/scam_bank_alert.png",2026-08-01T13:10:00,mute,"Financial phishing scam blocked"
+129,202,Sister Ananya,101,G1,"Hey Rahul & I sent the wedding invitation card! Ceremony on Nov 15th at Grand Palace.","data/media/wedding_card.png",2026-08-01T14:00:00,digest,"Family event invitation digest"
+130,203,College Friend Sam,101,,"Hey bro, are we still meeting for coffee at 4 PM?","data/media/voice_lunch.wav",2026-08-01T15:00:00,notify,"Direct message from close friend regarding today's plan"
+131,205,Finance Manager,101,,"Please submit your monthly travel expense reimbursement invoices before end of day.","",2026-08-01T15:30:00,digest,"Work reimbursement reminder digest"
+132,997,Crypto Deals,101,G5,"Exclusive 500% ROI crypto signal! Join secret Telegram group now!","",2026-08-01T16:00:00,mute,"Unsolicited promotional marketing spam"
